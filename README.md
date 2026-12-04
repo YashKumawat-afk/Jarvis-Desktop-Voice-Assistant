@@ -112,13 +112,8 @@ sudo apt-get update && sudo apt-get install espeak
   
    <li><h2> Jarvis, Can you send email to Gaurav?</h2></li>
   <li><h2>What I say sir, Sir</h2></li>
-   <li><h2>Gaurav is a good boy</h2></li>
+   <li><h2>Yash is a good boy</h2></li>
   <li><h2> Email is sent successfully, Sir</h2></li>
   
   # And so on....
   
-<a href="https://techtalkswithgaurav.blogspot.com/2020/06/your-personal-assistant-jarvis.html" target="_blank">Read complete blog article</a>
-
-## Contribution:
-Thank you for your interest in contributing to our Repo! Pull requests are welcome. For fixing typos, please make a PR with your fixes. We are happy for every contribution.
-A lot can be done with this project. Core AI chatbot like functionality can be added. More python scripts can be associated. Pull requests for any such changes are accepted. Feel free to fork this project and make your own changes too.
